@@ -5,7 +5,7 @@ DiGraph class:
 * This class contains an internal class called nodeData:
 The nodeData internal class initializes a vertex in a graph by a unique key and location.
  If we do not initialize a location to the node, its location will be null.
- In addition, the node has additional properties that are set at the time the node is initialized, 
+Moreover, the node has additional properties that are set at the time the node is initialized, 
 this properties initialized in the same way for all tne nodes:
 Tag- Indicates whether the node belongs to any connected component in the graph.
 Info- The color of the node. In running algorithms in the Algo Graph class, the node color indicates whether we were able to reach the node.
@@ -70,7 +70,7 @@ The algorithm uses the node info field and first colors all the nodes in white.
 During the run of the algorithm, each node we were able to reach was marked in black.
 The algorithm returns all the nodes we were able to reach from the beginning node.
 
-n addition we implemented a plot function that draws a directed graph with the help of the matplotlib library, 
+In addition we implemented a plot function that draws a directed graph with the help of the matplotlib library, 
 we added the nodes and edges with arrows in the appropriate places.
 If there is a node without pos:
 We took an average of his neighbors' pos and updated his pos on that average,
