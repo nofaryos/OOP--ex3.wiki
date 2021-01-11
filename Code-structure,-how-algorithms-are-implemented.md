@@ -28,10 +28,10 @@ In this class you can initialize the graph, save a graph to a file in jason form
  a file in jason format using the save and load functions.
 
 
-We will present the algorithms in this class:
+The algorithms in this class:
 
 
-shortest_path: A function that accepts two keys that represent two nodes in the graph and finds 
+Shortest Path: A function that accepts two keys that represent two nodes in the graph and finds 
 the path with the minimum weight between them.
 If there is a path between the two node, the function returns the keys of the nodes in the
 path, as well as the weight of the path.
@@ -49,7 +49,7 @@ We kept the nodes in a priority queue data structure, the priority of each node 
  the minimum weight and thus ensured we found the path with the minimum weight between the two nodes.
 The algorithm returns a dictionary of all the nodes we were able to reach from the beginning node and the ancestor of each node we were able to reach
 
-connected_component: An algorithm that finds a strong node connected component in the graph,
+Connected Component: An algorithm that finds a strong node connected component in the graph,
  meaning that the algorithm returns a set of nodes where it can be reached from any node to any node.
 To implement this algorithm we used another algorithm which is BFS.
 We called BFS twice - the first time with the out edges of the node with which we called 
@@ -59,7 +59,7 @@ the nodes that reach that node.
 The group of nodes we returned is the group of intersections between these two groups -
  that is, all the nodes that reach the same node and all the nodes that we were able to reach from the same node.
 
-connected_components: An algorithm that finds all the strong binding elements in a graph.
+Connected Components: An algorithm that finds all the strong binding elements in a graph.
 To implement this algorithm we will repeat the process of finding connected_component 
 for each node in the graph, but only if it does not belong to a particular connected component.
   A node that already belongs to any connected component has a (-1) tag.
