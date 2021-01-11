@@ -11,7 +11,7 @@ Tag- Indicates whether the node belongs to any connected component in the graph.
 Info- The color of the node. In running algorithms in the Algo Graph class, the node color indicates whether we were able to reach the node.
 Weight- used to find weights of paths in a graph.
 
- *This class creates a directed weighted graph.
+* This class creates a directed weighted graph.
 The graph consists of nodes data objects- Which represent the vertices in the graph,
  and edges that connect between the nodes. Each side has a weight that is the "cost" of the side up to the target node.
 In this class you can run various functions on the graph:
