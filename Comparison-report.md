@@ -47,7 +47,7 @@ In java, on the other hand, we only have access to the out edges, so when we wan
 Perhaps the implementation in java is the most effective because we returned a Boolean answer in java - whether the graph is connected or not and used the information of the nodes after running this algorithm. In Python, on the other hand, we returned a dictionary of nodes that we were able to reach and their ancestors.
 *** 
 
-**Correctness check for some Graph :**
+**Correctness check for small graphs :**
 
 
 
