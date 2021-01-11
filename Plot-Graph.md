@@ -17,7 +17,7 @@ The Graphs from the Ex3_main :
 ![](https://github.com/nofaryos/OOP--ex3/blob/master/wiki_images/check2_1.png)
 
 
-**Graph not connected:**
+**Not Connected Graphs:**
 
 ![](https://github.com/nofaryos/OOP--ex3/blob/master/wiki_images/plot1_1.png)
 
