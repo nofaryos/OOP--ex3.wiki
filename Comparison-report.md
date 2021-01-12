@@ -6,10 +6,15 @@
 Details on each graph:
 
 *Graph 1- graph with 10 nodes and 80 edges.*
+
 *Graph 2- graph with 100 nodes and 800 edges.*
+
 *Graph 3- graph with 1000 nodes and 8000 edges.*
+
 *Graph 4- graph with 10000 nodes and 80000 edges.*
+
 *Graph 5- graph with 20000 nodes and 160000 edges.*
+
 *Graph 6- graph with 30000nodes and 240000 edges.*
 
 **For each of the graphs we checked the run times in each of the implementations mentioned above in the following functions:**
