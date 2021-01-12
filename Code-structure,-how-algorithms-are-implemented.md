@@ -1,28 +1,37 @@
 On this page we will detail you about the interfaces, classes and functions in our project.
 The project consists of two classes: DiGraph and GrapgAlgo that implement the interfaces of: GraphInterface, GraphAlgoInterface.
 
-DiGraph class:
+*DiGraph class:*
 * This class contains an internal class called nodeData:
+*nodeData class:*
 The nodeData internal class initializes a vertex in a graph by a unique key and location.
  If we do not initialize a location to the node, its location will be null.
 Moreover, the node has additional properties that are set at the time the node is initialized, 
 this properties initialized in the same way for all tne nodes:
+
 Tag- Indicates whether the node belongs to any connected component in the graph.
+
 Info- The color of the node. In running algorithms in the Algo Graph class, the node color indicates whether we were able to reach the node.
+
 Weight- used to find weights of paths in a graph.
+
+*DiGraph:*
 
 * This class creates a directed weighted graph.
 The graph consists of nodes data objects- Which represent the vertices in the graph,
  and edges that connect between the nodes. Each side has a weight that is the "cost" of the side up to the target node.
 In this class you can run various functions on the graph:
-Addind / removing a node.
-Addind / removing an edge.
-A function that returns the number of changes that made to the graph.
-A function that returns the nodes that the graph contains.
-A function that returns the number of edges/ nodes in the graph,
-A function that returns the edges that exist in the graph and their weights.
+**remove_node(id1)** - A function that removing the node with id1.
+**remove_edge(node_id1, node_id2)**- A function that removing the edge between node_id1 to node_id2.
+**get_mc()**- A function that returns the number of changes that made to the graph.
+**get_all_v()**- A function that returns the nodes that the graph contains.
+**v_size()**- A function that returns the number of nodes in the graph.
+**e_size()**- A function that returns the number of edges in the graph.
+**all_in_edges_of_node(id1)**- A function that returns all the in-edges to the node with id id1 and their weights.
+**all_out_edges_of_node(id1)**- A function that returns all the out-edges to the node with id id1 and their weights.
+**add_node(node_id, pos)**- A function that adding the node with id node_id to the graph.
 
-GraphAlgo class:
+*GraphAlgo class:*
 This class contains a number of algorithms that operate on Digraphs.
 In this class you can initialize the graph, save a graph to a file in jason format and initialize a graph from
  a file in jason format using the save and load functions.
