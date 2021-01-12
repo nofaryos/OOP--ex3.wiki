@@ -24,23 +24,23 @@ The graph consists of nodes data objects- Which represent the vertices in the gr
  and edges that connect between the nodes. Each side has a weight that is the "cost" of the side up to the target node.
 In this class you can run various functions on the graph:
 *
-***remove_node(id1)** - A function that removing the node with id1.
+* **remove_node(id1)** - A function that removing the node with id1.
 
-***remove_edge(node_id1, node_id2)**- A function that removing the edge between node_id1 to node_id2.
+* **remove_edge(node_id1, node_id2)**- A function that removing the edge between node_id1 to node_id2.
 
-***get_mc()**- A function that returns the number of changes that made to the graph.
+* **get_mc()**- A function that returns the number of changes that made to the graph.
 
-***get_all_v()**- A function that returns the nodes that the graph contains.
+* **get_all_v()**- A function that returns the nodes that the graph contains.
 
-***v_size()**- A function that returns the number of nodes in the graph.
+* **v_size()**- A function that returns the number of nodes in the graph.
 
-***e_size()**- A function that returns the number of edges in the graph.
+* **e_size()**- A function that returns the number of edges in the graph.
 
-***all_in_edges_of_node(id1)**- A function that returns all the in-edges to the node with id id1 and their weights.
+* **all_in_edges_of_node(id1)**- A function that returns all the in-edges to the node with id id1 and their weights.
 
-***all_out_edges_of_node(id1)**- A function that returns all the out-edges to the node with id id1 and their weights.
+* **all_out_edges_of_node(id1)**- A function that returns all the out-edges to the node with id id1 and their weights.
 
-***add_node(node_id, pos)**- A function that adding the node with id node_id to the graph.
+* **add_node(node_id, pos)**- A function that adding the node with id node_id to the graph.
 
 *GraphAlgo class:*
 This class contains a number of algorithms that operate on Digraphs.
