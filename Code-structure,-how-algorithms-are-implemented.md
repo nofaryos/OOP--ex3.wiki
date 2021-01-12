@@ -3,7 +3,9 @@ The project consists of two classes: DiGraph and GrapgAlgo that implement the in
 
 *DiGraph class:*
 * This class contains an internal class called nodeData:
+
 *nodeData class:*
+
 The nodeData internal class initializes a vertex in a graph by a unique key and location.
  If we do not initialize a location to the node, its location will be null.
 Moreover, the node has additional properties that are set at the time the node is initialized, 
