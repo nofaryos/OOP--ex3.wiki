@@ -1,4 +1,4 @@
-**Hp PC Specifications:** i7, Memory: 16.0GB, Processor: Intel (R) Core (Tm) i7-8565U CPU 1.80GHz 1.99GHz
+**ASUS PC Specifications:** i7, Memory: 7.9GB, Processor: Intel (R) Core (Tm) i7-8565U CPU 1.80GHz, num of Processors: 8.
 
 
 **In this report we performed run times comparisons of 6 graphs in three different implementations: Jave, Phyton, NetworX.**
