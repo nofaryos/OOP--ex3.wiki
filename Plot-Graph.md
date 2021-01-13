@@ -2,27 +2,27 @@ On this page we will present some graphs that can be created in the plot functio
 
 The Graphs from the Ex3_main :
 
-**Check0:**
+* *Check_0:*
 
 ![](https://github.com/nofaryos/OOP--ex3/blob/master/wiki_images/check0_1.png)
 
 
-**Check1:**
+* *Check_1:*
 
 
 ![](https://github.com/nofaryos/OOP--ex3/blob/master/wiki_images/check1_1.png)
 
-**Check2:**
+* *Check_2:*
 
 ![](https://github.com/nofaryos/OOP--ex3/blob/master/wiki_images/check2_1.png)
 
 
-**Not Connected Graphs:**
+* *Not Connected Graphs:*
 
 ![](https://github.com/nofaryos/OOP--ex3/blob/master/wiki_images/plot1_1.png)
 
 
-**Graphs:**
+* *Graphs:*
 
 **1.**
 
