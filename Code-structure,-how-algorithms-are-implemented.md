@@ -11,11 +11,11 @@ The nodeData internal class initializes a vertex in a graph by a unique key and 
 Moreover, the node has additional properties that are set at the time the node is initialized, 
 this properties initialized in the same way for all tne nodes:
 
-*Tag- Indicates whether the node belongs to any connected component in the graph.
+* Tag- Indicates whether the node belongs to any connected component in the graph.
 
-*Info- The color of the node. In running algorithms in the Algo Graph class, the node color indicates whether we were able to reach the node.
+* Info- The color of the node. In running algorithms in the Algo Graph class, the node color indicates whether we were able to reach the node.
 
-*Weight- used to find weights of paths in a graph.
+* Weight- used to find weights of paths in a graph.
 
 The functions on this class are gettes and setters of the node fildes.
 
