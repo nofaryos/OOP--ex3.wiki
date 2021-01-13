@@ -1,5 +1,5 @@
-On this page we will detail you about the interfaces, classes and functions in our project.
-The project consists of two classes: DiGraph and GrapgAlgo that implement the interfaces of: GraphInterface, GraphAlgoInterface.
+### **On this page we will detail you about the interfaces, classes and functions in our project.**
+### **The project consists of two classes: DiGraph and GrapgAlgo that implement the interfaces of: GraphInterface, GraphAlgoInterface.**
 
 *DiGraph class:*
 * This class contains an internal class called nodeData:
