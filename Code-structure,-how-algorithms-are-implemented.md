@@ -55,9 +55,6 @@ In this class you can run various functions on the graph:
 ***GraphAlgo class:***
 
 This class contains a number of algorithms that operate on Digraphs.
-In this class you can initialize the graph, save a graph to a file in jason format and initialize a graph from
-a file in jason format using the save and load functions.
-
 
 The functions in this class:
 
